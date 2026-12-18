@@ -26,11 +26,11 @@ The datasheet and product brief have separate revision numbers. Dates follow eac
 | 产品简介 / Product brief | [KHCM100-Product-Brief-ZH.pdf](./doc/KHCM100/KHCM100-Product-Brief-ZH.pdf) | `product-brief-v1.3` |
 
 1. 保留历史文件。在 `doc/` 下按原命名格式新增 PDF，文件名以 `-V主版本.次版本-YYMMDD.pdf` 结尾。修订已发布的内容时递增版本号。
-2. 在对应文档的小节顶部记录版本、日期和变更，更新两份 README 中的发布日期和产品简介预览链接。README 和产品页的数据手册下载链接始终指向固定文件，中文使用 Gitee，英文使用 GitHub。
+2. 在对应文档的小节顶部记录版本、日期和变更，更新两份 README 中的发布日期和产品简介预览链接。README 和产品页的数据手册下载链接使用最新正式发行版中的同名附件，中文使用 Gitee，英文使用 GitHub。
 3. 在仓库根目录运行 `python scripts/docs.py --update`，按版本号生成固定文件和 [SHA256SUMS](./SHA256SUMS)。运行 `python scripts/docs.py` 只检查文件。两个仓库的校验清单应一致。
-4. 正式发布时，仅为有变更的文档创建独立标签。发布附件使用带版本号的原件，保留旧标签和旧附件。
+4. 正式发布时，仅为有变更的文档创建独立标签。保留旧标签和旧附件。每次发布正式版时，在两个平台同时上传带版本号的原件和当前的 `KHCM100-Datasheet-ZH.pdf`。即使只更新产品简介，也要附上当前数据手册，确保 `latest` 下载链接可用。
 
 1. Keep past editions. Add each new PDF under `doc/` using the existing name ending in `-Vmajor.minor-YYMMDD.pdf`. Increment the revision for any correction to a published file.
-2. Add the revision, date and changes at the top of the relevant section. Update publication dates and product brief preview links in both READMEs. Keep the datasheet download URL on the READMEs and product pages pointed at the current file on Gitee for Chinese and GitHub for English.
+2. Add the revision, date and changes at the top of the relevant section. Update publication dates and product brief preview links in both READMEs. Keep the datasheet download URL on the READMEs and product pages pointed at the latest release asset on Gitee for Chinese and GitHub for English.
 3. From the repository root, run `python scripts/docs.py --update` to refresh the fixed paths and [SHA256SUMS](./SHA256SUMS) using the highest revision of each document. Run `python scripts/docs.py` for a read-only check. Compare the manifests across both repositories.
-4. At release time, tag only the documents that changed. Attach the versioned PDFs and preserve previous tags and assets.
+4. At release time, tag only the documents that changed. Preserve previous tags and assets. For every stable release on both platforms, attach the versioned originals and the current `KHCM100-Datasheet-ZH.pdf`. Include this file even for product brief updates so that the `latest` links keep working.

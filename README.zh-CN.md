@@ -8,7 +8,7 @@
 
 | 资料 | 发布日期 | 主要内容 |
 | --- | --- | --- |
-| [**下载数据手册（PDF）**](https://gitee.com/ChengDu-KunHong/kh-khcm-doc/raw/master/doc/KHCM100/KHCM100-Datasheet-ZH.pdf) | 2026-12-15 | 引脚定义、接口时序、电气特性、封装与布线 |
+| [**下载数据手册（PDF）**](https://gitee.com/ChengDu-KunHong/kh-khcm-doc/releases/download/latest/KHCM100-Datasheet-ZH.pdf) | 2026-12-15 | 引脚定义、接口时序、电气特性、封装与布线 |
 | [**产品简介**](https://gitee.com/ChengDu-KunHong/kh-khcm-doc/blob/master/doc/KHCM100-Series-Product%20Brief-ZH-CN-V1.3-261215.pdf) | 2026-12-15 | 型号对比、功能框图与典型应用 |
 
 两份 PDF 均为简体中文，覆盖 KHCM104、KHCM102 和 KHCM102L。[仓库内最新版](./doc/KHCM100/) · [SHA-256 校验值](./SHA256SUMS)

@@ -8,7 +8,7 @@ Kunhong’s KHCM100 series integrates a USB 2.0 High-Speed controller and PHY wi
 
 | Document | Published | Contents |
 | --- | --- | --- |
-| [**Download datasheet (PDF)**](https://github.com/kunhong-elec/KH-KHCM-DOC/raw/refs/heads/main/doc/KHCM100/KHCM100-Datasheet-ZH.pdf) | 2026-12-15 | Pin assignments, timing, electrical limits, package and layout |
+| [**Download datasheet (PDF)**](https://github.com/kunhong-elec/KH-KHCM-DOC/releases/latest/download/KHCM100-Datasheet-ZH.pdf) | 2026-12-15 | Pin assignments, timing, electrical limits, package and layout |
 | [**Product brief**](https://github.com/kunhong-elec/KH-KHCM-DOC/blob/main/doc/KHCM100-Series-Product%20Brief-ZH-CN-V1.3-261215.pdf) | 2026-12-15 | Model comparison, block diagrams and applications |
 
 Both PDFs are **in Simplified Chinese** and cover KHCM104, KHCM102 and KHCM102L. [Current files in this repository](./doc/KHCM100/) · [SHA-256 checksums](./SHA256SUMS)
